@@ -537,31 +537,31 @@ dependencies:
     version: 2:2.8.4-2
 services:
   clouddriver:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   deck:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   dinghy:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   echo:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   fiat:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   front50:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   gate:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   igor:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   kayenta:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   monitoring-daemon:
     commit: null
@@ -570,15 +570,15 @@ services:
     commit: null
     version: 2.26.0
   orca:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   rosco:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
   terraformer:
-    commit: TBD
+    commit: 993a5ece3b233fe9410b6aa8784c9c9938481e75
     version: 2.40.16
-timestamp: "TBD"
+timestamp: "2026-11-30 18:28:01"
 version: 2.40.16
 </code>
 </pre>
