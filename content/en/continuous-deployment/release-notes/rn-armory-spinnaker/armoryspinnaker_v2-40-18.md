@@ -658,7 +658,10 @@ version: 2.40.18
 #### Spinnaker Orca - 1.40.0
 
 
-#### Spinnaker Clouddriver - 1.40.0
+#### Spinnaker Kayenta - 1.40.0
+
+
+#### Spinnaker Terraformer - 1.40.0
 
 
 #### Spinnaker Rosco - 1.40.0
