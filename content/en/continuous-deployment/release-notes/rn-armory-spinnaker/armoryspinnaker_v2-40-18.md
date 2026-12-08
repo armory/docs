@@ -18,14 +18,21 @@ FOR EXAMPLE, "Armory Continuous Deployment Release LTS" or "Armory Continuous De
 
 ## What's new in 2.40.18
 
-{{% alert color="success" title="Changes since 2.40.15" %}}
+{{% alert color="success" title="Changes since 2.40.17" %}}
 These are the only changes in this release. Everything after this section is unchanged from earlier 2.40.x releases.
+
+**Changes**
+
+- Clouddriver registers many AWS and ECS accounts much faster. It now indexes each provider's agents by account instead of scanning every agent each time an account is added or updated. In a benchmark with 3,000 accounts, registration dropped from about 249 seconds to about 10 seconds ([#8429](https://github.com/spinnaker/spinnaker/pull/8429)).
 
 **Fixed issues**
 
-- 2.40.16: Rosco validates the Helm bake `outputName` before it builds the `helm template` command. The name must start and end with a letter or digit and contain only letters, digits, `.`, `_`, and `-` (matching `^[a-zA-Z0-9]([a-zA-Z0-9._-]*[a-zA-Z0-9])?$`). Bakes with any other `outputName` are rejected ([#8543](https://github.com/spinnaker/spinnaker/pull/8543)).
-- 2.40.17: Clouddriver fixes a race condition when loading dynamic accounts ([#7791](https://github.com/spinnaker/spinnaker/pull/7791)).
-- 2.40.18: Clouddriver restores Cloud Foundry error handling. Cloud Foundry errors keep their error code and description, and a 404 returns an empty result again. Route creation reuses an existing route when the host, path, or port is already taken, and creating a service binding ignores an already-bound service instance. Previously these calls failed with `Status: 400, Method: POST, URL: .../v2/routes, Message: Bad Request` ([#8580](https://github.com/spinnaker/spinnaker/pull/8580)).
+- Clouddriver's SQL cache cleanup no longer deletes cached data, Lambda data in particular, for accounts that are still configured. Previously, cleanup could remove an account's data while its caching agents were briefly absent during an account update or after a failed update, so the account stayed in `/credentials` with missing data. Cleanup now skips records that belong to accounts still present in the credentials repositories, and skips the run if it can't read the configured accounts. Clouddriver counts skipped records in the new `sql.cacheCleanupAgent.dataTypeRecordsProtected` metric and logs a warning. This protection is on by default through `sql.unknown-agent-cleanup-agent.protectConfiguredAccounts` (default `true`). Set it to `false` to restore the previous behavior. While it is `true`, records left behind by something other than account removal, such as a removed region, are kept until the account itself is removed ([#8555](https://github.com/spinnaker/spinnaker/pull/8555)).
+- Clouddriver restores Cloud Foundry error handling. Cloud Foundry errors keep their error code and description, and a 404 returns an empty result again. Route creation reuses an existing route when the host, path, or port is already taken, and creating a service binding ignores an already-bound service instance. Previously these calls failed with `Status: 400, Method: POST, URL: .../v2/routes, Message: Bad Request` ([#8580](https://github.com/spinnaker/spinnaker/pull/8580)).
+{{% /alert %}}
+
+{{% alert color="info" title="Unchanged from previous 2.40.x releases" %}}
+The sections below are carried over from 2.40.0 through 2.40.18 for reference.
 {{% /alert %}}
 
 ## Required Armory Operator version
