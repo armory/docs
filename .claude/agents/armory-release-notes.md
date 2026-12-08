@@ -91,6 +91,7 @@ A new minor has no previous cutoff on its own branch, and the new notes are not 
 
 - Match the style of the existing notes: user-facing wording, past or present tense that says what changed for the user, and no internal jargon. One bullet per change, with the PR link as `([#1234](https://github.com/spinnaker/spinnaker/pull/1234))`. Armory-only PRs (from `armory-io/armory-extensions`) get no link; just describe the change.
 - Say what the user must do when a change needs action (new config, a rejected input, a migration).
+- When a note mentions a configuration change (a new, renamed, removed or re-defaulted property, or a new opt-in or opt-out key), link the PR that introduced that change, and do it wherever the key appears (Changes, Fixed issues, Breaking changes, Highlighted updates). Link only OSS `spinnaker/spinnaker` PRs, using the original PR number. If the change came from armory-extensions, describe it without a link. If the PR that introduced a key is a different PR from the one the bullet is about (for example a fix that flips a default added earlier), link both.
 - Never invent a change, CVE ID, PR number, date or commit. Cite a CVE or advisory ID only if the PR body, the commit or the advisory page confirms it; subagent summaries are not enough. If you can't tell what a PR does, list it under "Needs review" in your report instead of guessing.
 - Don't change files outside the new notes file.
 
