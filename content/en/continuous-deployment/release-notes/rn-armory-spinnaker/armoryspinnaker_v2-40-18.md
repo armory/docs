@@ -32,15 +32,8 @@ These are the only changes in this release. Everything after this section is unc
 {{% /alert %}}
 
 {{% alert color="info" title="Unchanged from previous 2.40.x releases" %}}
-The sections below are carried over from 2.40.0 through 2.40.18 for reference.
+The sections below are carried over from 2.40.0 through 2.40.17 for reference.
 {{% /alert %}}
-
-## Required Armory Operator version
-{{% alert color="warning" title="Important" %}}
-[Armory Operator]({{< ref "armory-operator" >}}) has been deprecated and will is considered EOL. Please migrate to the [Kustomize]({{< ref "armory-operator-to-kustomize-migration" >}}) method of deployment.
-{{% /alert %}}
-
-To install, upgrade, or configure Armory CD 2.40.18, use Armory Operator 1.8.6 or later.
 
 ## Security
 
@@ -517,6 +510,8 @@ window.spinnakerSettings.executionCountOptions = [5, 10, 25, 100];
 If the setting is unset or empty, Deck uses the default options (1, 2, 5, 10, 20, 30, 40, 50, 100, 200).
 ### Fixed issues
 
+- Clouddriver's SQL cache cleanup no longer deletes cached data, Lambda data in particular, for accounts that are still configured. It skips records that belong to accounts still present in the credentials repositories, and skips the run if it can't read the configured accounts. Set `sql.unknown-agent-cleanup-agent.protectConfiguredAccounts` to `false` to restore the previous behavior ([#8555](https://github.com/spinnaker/spinnaker/pull/8555)).
+- Clouddriver restores Cloud Foundry error handling. Cloud Foundry errors keep their error code and description, a 404 returns an empty result again, route creation reuses an existing route when the host, path, or port is already taken, and creating a service binding ignores an already-bound service instance ([#8580](https://github.com/spinnaker/spinnaker/pull/8580)).
 - Orca sends the Clouddriver requests that its Retrofit 2 migration left unsent. Clouddriver's cache is refreshed again after stages delete a load balancer, create, update, or delete a security group, destroy a job, or change a Lambda function. Canceling a Run Job stage, or letting it time out, now stops the job instead of leaving it running ([#8144](https://github.com/spinnaker/spinnaker/pull/8144)).
 - Clouddriver's SQL task, account definition, and event repositories retry transient database errors, such as failovers, dropped connections, and deadlocks, using the `sql.retries` settings (by default, 5 attempts with a 100 ms backoff). Previously, the retry configuration had no effect and these errors failed on the first attempt ([#8111](https://github.com/spinnaker/spinnaker/pull/8111)).
 - ECS accounts pick up changes to their backing AWS account, such as a new region, without restarting Clouddriver ([#8196](https://github.com/spinnaker/spinnaker/pull/8196)).
@@ -663,10 +658,7 @@ version: 2.40.18
 #### Spinnaker Orca - 1.40.0
 
 
-#### Spinnaker Kayenta - 1.40.0
-
-
-#### Spinnaker Terraformer - 1.40.0
+#### Spinnaker Clouddriver - 1.40.0
 
 
 #### Spinnaker Rosco - 1.40.0
