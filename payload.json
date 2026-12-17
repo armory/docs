@@ -2,79 +2,127 @@
   "armoryServices": [
     {
       "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Clouddriver",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Deck",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Terraformer",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Echo",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Dinghy",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Fiat",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Front50",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Gate",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
-      "name": "Armory Igor",
-      "previousVersion": "2.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "2.42.1",
+      "currentVersion": "2.42.2",
       "name": "Armory Kayenta",
-      "previousVersion": "2.42.0"
+      "previousVersion": "2.42.1"
     },
     {
       "commitMessages": [],
-      "currentVersion": "2.42.1",
+      "currentVersion": "2.42.2",
       "name": "Armory Orca",
-      "previousVersion": "2.42.0"
+      "previousVersion": "2.42.1"
     },
     {
       "commitMessages": [],
-      "currentVersion": "2.42.1",
+      "currentVersion": "2.42.2",
       "name": "Armory Rosco",
-      "previousVersion": "2.42.0"
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Echo",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Fiat",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Dinghy",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Front50",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Gate",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Clouddriver",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Deck",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Terraformer",
+      "previousVersion": "2.42.1"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "2.42.2",
+      "name": "Armory Igor",
+      "previousVersion": "2.42.1"
     }
   ],
-  "armoryVersion": "2.42.1",
+  "armoryVersion": "2.42.2",
   "ossServices": [
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Kayenta",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Orca",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Rosco",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Echo",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Fiat",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Dinghy",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Front50",
+      "previousVersion": "1.42.0"
+    },
+    {
+      "commitMessages": [],
+      "currentVersion": "1.42.0",
+      "name": "Spinnaker Gate",
+      "previousVersion": "1.42.0"
+    },
     {
       "commitMessages": [],
       "currentVersion": "1.42.0",
@@ -96,55 +144,7 @@
     {
       "commitMessages": [],
       "currentVersion": "1.42.0",
-      "name": "Spinnaker Echo",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Dinghy",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Fiat",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Front50",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Gate",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
       "name": "Spinnaker Igor",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Kayenta",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Orca",
-      "previousVersion": "1.42.0"
-    },
-    {
-      "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Rosco",
       "previousVersion": "1.42.0"
     }
   ],
@@ -162,40 +162,40 @@
     },
     "services": {
       "clouddriver": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "deck": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "dinghy": {
         "commit": "18d8ca386dd06e1b82df2be8523768a7fa7a5e57",
-        "version": "2.42.1"
+        "version": "2.42.2"
       },
       "echo": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "fiat": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "front50": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "gate": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "igor": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "kayenta": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "monitoring-daemon": {
         "commit": null,
@@ -206,19 +206,19 @@
         "version": "2.26.0"
       },
       "orca": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "rosco": {
-        "commit": "5401b4a75c25a13ad21f0ef93af59979fef8e585",
-        "version": "2.42.1"
+        "commit": "c2b0d20c53f396fe7c291055141aaa4df0c60733",
+        "version": "2.42.2"
       },
       "terraformer": {
         "commit": "16a62864783126d5c7413fb08a97e2ffc2894d31",
-        "version": "2.42.1"
+        "version": "2.42.2"
       }
     },
-    "timestamp": "2026-11-30 17:00:41",
-    "version": "2.42.1"
+    "timestamp": "2026-12-17 01:07:46",
+    "version": "2.42.2"
   }
 }
