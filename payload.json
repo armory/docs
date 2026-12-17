@@ -95,9 +95,9 @@
     },
     {
       "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Echo",
-      "previousVersion": "1.42.0"
+      "currentVersion": "1.40.0",
+      "name": "Spinnaker Gate",
+      "previousVersion": "1.40.0"
     },
     {
       "commitMessages": [],
@@ -113,15 +113,15 @@
     },
     {
       "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Front50",
-      "previousVersion": "1.42.0"
+      "currentVersion": "1.40.0",
+      "name": "Spinnaker Deck",
+      "previousVersion": "1.40.0"
     },
     {
       "commitMessages": [],
-      "currentVersion": "1.42.0",
-      "name": "Spinnaker Gate",
-      "previousVersion": "1.42.0"
+      "currentVersion": "1.40.0",
+      "name": "Spinnaker Dinghy",
+      "previousVersion": "1.40.0"
     },
     {
       "commitMessages": [],
@@ -148,7 +148,7 @@
       "previousVersion": "1.42.0"
     }
   ],
-  "ossVersion": "1.42.0",
+  "ossVersion": "1.40.0",
   "prerelease": false,
   "stack": {
     "artifactSources": {
